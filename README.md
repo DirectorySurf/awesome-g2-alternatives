@@ -13,6 +13,7 @@
 * [SoftwareSuggest](https://www.softwaresuggest.com) – Reviews and price comparisons.
 * [SaaSworthy](https://www.saasworthy.com) – Data-driven SaaS discovery and comparisons.
 * [Startup Tools List](https://startuptoolslist.com) – Curated directory of tools for building and launching startups.
+* [Tools Alternatives](https://toolsalternatives.com) – Independent comparisons of business SaaS plans, free-tier limits, and open-source alternatives backed by published vendor pricing.
 
 ---
 
